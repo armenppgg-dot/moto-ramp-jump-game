@@ -1,0 +1,83 @@
+:root {
+  color-scheme: light;
+  --bg: #e9f0f7;
+  --panel: #f7f9fc;
+  --text: #243447;
+  --road: #516272;
+  --road-top: #6f8597;
+  --ramp: #405463;
+  --moto: #2f6b7a;
+  --accent: #7c9bb2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: linear-gradient(180deg, #dfe8f1 0%, var(--bg) 70%);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.game-shell {
+  width: min(960px, 100vw);
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #c7d3df;
+  background: #d9e5ef;
+  touch-action: none;
+}
+
+.hud {
+  display: flex;
+  gap: 20px;
+  font-size: 15px;
+  background: var(--panel);
+  border: 1px solid #d3dde8;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.control-btn {
+  flex: 1;
+  border: 1px solid #98acbf;
+  background: #eef3f8;
+  color: var(--text);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.control-btn:active {
+  background: #dde7f0;
+}
+
+.hint {
+  margin: 0;
+  font-size: 14px;
+  color: #425a70;
+}
+
+@media (min-width: 800px) {
+  .controls {
+    max-width: 360px;
+  }
+}

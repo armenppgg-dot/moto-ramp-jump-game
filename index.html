@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moto Ramp Jump Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="game" width="960" height="540" aria-label="Moto Ramp Jump Game"></canvas>
+      <div class="hud">
+        <div>Скорость: <span id="speed">0</span></div>
+        <div>Прыжок: <span id="state">земля</span></div>
+      </div>
+      <div class="controls" aria-hidden="false">
+        <button id="brakeBtn" class="control-btn">Тормоз</button>
+        <button id="throttleBtn" class="control-btn">Газ</button>
+      </div>
+      <p class="hint">ПК: ←/→ для скорости, Пробел для небольшого подскока. Телефон: кнопки Тормоз/Газ.</p>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
